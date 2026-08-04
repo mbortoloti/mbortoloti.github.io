@@ -5,6 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
+1. [Amaral, V. S., Bortoloti, M. A. A., Lopes, J. O., Silva, G. N., An adaptative proximal point method for nonsmooth and nonconvex optimization on Hadamard manifolds, Journal of Optimization Theory and Applications, Volume 210, (2026)](https://link.springer.com/article/10.1007/s10957-026-03046-7) [Julia Codes](https://github.com/mbortoloti/AdapGRPPM)
+
 1. [Bortoloti, M. A. A. ,Computational performance of a generalized descent gradient method based algorithm with conformable fractional-order derivatives, Journal of Computational and Applied Mathematics, Volume 462, (2025).](https://www.sciencedirect.com/science/article/abs/pii/S0377042724007283?via%3Dihub)
 
 1. [Bortoloti, M. A. A., Fernandes, T. A., Ferreira, An efficient damped Newton-type algorithm with globalization strategy on Riemannian manifolds, Journal of Computational and Applied Mathematics, Volume 403,  (2022).](https://www.sciencedirect.com/science/article/abs/pii/S0377042721004763) [Matlab Codes](http://www2.uesb.br/professor/mbortoloti/wp-content/uploads/2020/08/public_codes.zip)
