@@ -52,7 +52,7 @@ Listas de Exercícios
 [Lista 06](https://mbortoloti.github.io/files/linearalgebra/lista06.pdf)
 
 
-Links importantes
+Links úteis
 ======
 
 [Página do Julia](https://julialang.org/)
