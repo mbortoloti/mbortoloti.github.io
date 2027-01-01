@@ -21,7 +21,7 @@ Serão consideradas para a avaliação uma prova escrita para cada uma das três
 Bibliografia
 ======
 
-1. AXLER, Sheldon. Linear Algebra Done Right. 3. ed. Cham: Springer, 2015.
+1. AXLER, Sheldon. Linear Algebra Done Right. 3.ed. Springer, 2015.
 
 2. HOFFMAN, Kenneth; KUNZE, Ray. Linear Algebra. 2. ed. Englewood Cliffs: Prentice-Hall, 1971.
 
