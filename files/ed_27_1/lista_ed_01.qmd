@@ -1,0 +1,27 @@
+---
+title: "Lista de Exercícios: Cálculo e Otimização"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    html-math-method: mathjax
+---
+
+### Exercício 1
+Calcule a integral definida:
+$$\int_{0}^{1} x^2 e^x \, dx$$
+
+::: {.callout-note collapse="true" title="Ver Dica"}
+Aplique integração por partes duas vezes escolhendo $u = x^2$ e $dv = e^x \, dx$.
+:::
+
+::: {.callout-tip collapse="true" title="Ver Solução"}
+Integrando por partes:
+$$\int_{0}^{1} x^2 e^x \, dx = \Big[x^2 e^x\Big]_0^1 - 2\int_0^1 x e^x \, dx = e - 2\left(\Big[x e^x\Big]_0^1 - \int_0^1 e^x \, dx\right) = e - 2$$
+:::
+
+---
+
+### Exercício 2
+Seja $f: \mathbb{R}^n \to \mathbb{R}$ uma função continuamente diferenciável. Mostre que o vetor $-\nabla f(x)$ aponta na direção de maior decrescimento local.
+
