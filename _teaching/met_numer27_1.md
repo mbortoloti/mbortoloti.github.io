@@ -55,4 +55,5 @@ Listas de Exercícios
 Links importantes
 ======
 
-[Notebook Jupyter: como utilizar (Unicamp)](https://ime.unicamp.br/julialang/Blog/jupytercolab.html)
+[Página do Julia](https://julialang.org/)
+[Notebook Jupyter: como instalar (Unicamp)](https://ime.unicamp.br/julialang/Blog/jupytercolab.html)
