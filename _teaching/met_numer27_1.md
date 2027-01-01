@@ -12,7 +12,7 @@ Semestre 2027.1
 
 Ementa
 ======
-
+Noções básicas sobre erros. Resolução de Sistemas Lineares, Zeros de Funções, Interpolação. Integração Numérica. Métodos Numéricos para resolução de equações diferenciais.
 
 Avaliação
 ======
@@ -21,12 +21,12 @@ Avaliação
 Bibliografia
 ======
 
-1. Atkinson
-1. Burden
-1. Golub
-1. Franco
-1. Ruggiero
-1. Sperandio
+1. Kendall E. Atkinson. An Introduction to Numerical Analysis. 2nd Edition. John Wiley and Sons. 1998.
+1. Richard L. Burden e J. Douglas Faires. Análise Numérica. Cengage Learning. 2008.
+1. Gene H. Golub and Charles F. Van Loan. Matrix Computations. 4th Edition. Johns Hopkins University Press. 2013.
+1. Neide Bertoldi Franco. Cálculo Numérico. Pearson Prentice Hall. 2006.
+1. Márcia A. Gomes Ruggiero e Vera Lúcia da Rocha Lopes. Cálculo Numérico: Aspectos Teóricos e Computacionais. 2a Edição. Pearson Education. 1996.
+1. Décio Sperandio, João Teixeira Mendes e Luiz Henry Monken e Silva. Cálculo Numérico: Características Matemáticas e Computacionais dos Métodos Numéricos. Perason Prentice Hall. 2003.
 
 
 Plano de Curso
