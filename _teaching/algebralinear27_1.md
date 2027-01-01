@@ -12,7 +12,7 @@ Semestre 2027.1
 
 Ementa
 ======
-Espaços vetoriais, transformações lineares, autovalores e autovetores.
+Transformações lineares. Funções determinantes. Decomposição em somas diretas invariantes. Formas racionais e de Jordan. Espaços com produto interno. Operadores auto adjuntos. Teorema Espectral.
 
 Avaliação
 ======
@@ -21,47 +21,39 @@ Serão consideradas para a avaliação uma prova escrita para cada uma das três
 Bibliografia
 ======
 
-1. Boldrini, J. L., et all, Álgebra Linear, 3a Edição, Harbra, São Paulo, 1986.
-2. Hoffman, K. M., Kunze, R., Linear Algebra,, 2nd Edition, Pearson, 1971.
-3. Lay, D. C, eta all, Álgebra Linear e suas Aplicações, 5a Edição, LTC, Rio de Janeiro, 2018.
-4. Leon, S. J., Álgebra Linear com Aplicações, 9a Edição, LTC, Rio de Janeiro, 2018. 
-5. Lima, E. L., Álgebra Linear, 3a Edição, IMPA, Rio de Janeiro, 1998.
-6. Poole, D., Álgebra Linear, Cengage Learning, São Paulo, 2014.
+1. AXLER, Sheldon. Linear Algebra Done Right. 3. ed. Cham: Springer, 2015.
+
+2. HOFFMAN, Kenneth; KUNZE, Ray. Linear Algebra. 2. ed. Englewood Cliffs: Prentice-Hall, 1971.
+
+3. LANG, Serge. Linear Algebra. 3. ed. New York: Springer, 1987.
+
+4. GEL’FAND, I. M. Lectures on Linear Algebra. New York: Dover Publications, 1989.
+
+5. HALMOS, Paul R. Finite-Dimensional Vector Spaces. 2. ed. New York: Springer, 1974.
+
+6. KOSTRIKIN, Alexei I.; MANIN, Yuri I. Linear Algebra and Geometry. New York: Gordon and Breach Science Publishers, 1989.
+
 
 Plano de Curso
 ======
 Disponível no sistema SAGRES.
 
 
-Monitoria
-=======
-Terça-feira: 13:00h - 14:00h  (módulo IV)
-
-Sexta-feira: 13:00h - 14:00h  (Módulo IV) e 14:40 - 16:20 (Sala 14 do Módulo I)
-
-Monitor: Ademir Júnior
 
 
 Datas das Provas
 ======
 
-P1: ~~22/09/203~~ 25/09/2023 (FÍSICA), ~~20/09/2023~~ 19/10/2023 (MATEMÁTICA)
+P1:
 
-P2: 30/10/2023 (FÍSICA), 01/11/2023 (MATEMÁTICA)
+P2: 
 
-P3: 1918/12/2023 (FÍSICA), 14/12/2023 (MATEMÁTICA)
+P3: 
 
 
 Listas de Exercícios 
 ======
 
-[Lista 01](https://mbortoloti.github.io/files/linearalgebra/lista01.pdf)
+[Lista 01](https://mbortoloti.github.io/files/linearalgebra/xxxx.pdf)
 
-[Lista 02](https://mbortoloti.github.io/files/linearalgebra/lista02.pdf)
-
-[Lista 03](https://mbortoloti.github.io/files/linearalgebra/lista03.pdf)
-
-[Lista 04](https://mbortoloti.github.io/files/linearalgebra/lista04.pdf)
-
-[Lista 06](https://mbortoloti.github.io/files/linearalgebra/lista06.pdf)
 
