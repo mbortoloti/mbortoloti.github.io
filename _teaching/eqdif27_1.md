@@ -1,14 +1,14 @@
 ---
-title: "Álgebra Linear - DCET0076 e DCET0839"
+title: "Equações Diferenciais"
 collection: teaching
-type: "Cursos de Matemática e Física"
-permalink: /teaching/linearalgebra
+type: "Curso de Física"
+permalink: /teaching/eqdif
 venue: "DCET, UESB"
-date: 2023-08-01
+date: 2027-01-01
 location: "Vitória da Conquista-Ba, Brasil"
 ---
  
-Semestre 2023.2
+Semestre 2027.1
 
 Ementa
 ======
