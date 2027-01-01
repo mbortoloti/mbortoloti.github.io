@@ -21,7 +21,13 @@ Avaliação
 Bibliografia
 ======
 
+1. Atkinson
 1. Burden
+1. Golub
+1. Franco
+1. Ruggiero
+1. Sperandio
+
 
 Plano de Curso
 ======
