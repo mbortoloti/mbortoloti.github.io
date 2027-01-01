@@ -2,7 +2,7 @@
 title: "Métodos Numéricos I"
 collection: teaching
 type: "Curso de Matemática"
-permalink: /teaching/linearalgebra
+permalink: /teaching/metodosnumericos
 venue: "DCET, UESB"
 date: 2023-08-01
 location: "Vitória da Conquista-Ba, Brasil"
