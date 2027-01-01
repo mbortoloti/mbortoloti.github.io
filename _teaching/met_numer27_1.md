@@ -51,3 +51,8 @@ Listas de Exercícios
 
 [Lista 06](https://mbortoloti.github.io/files/linearalgebra/lista06.pdf)
 
+
+Links importantes
+======
+
+[Notebook Jupyter: como utilizar](https://docs.jupyter.org/pt-br/latest/running.html)
