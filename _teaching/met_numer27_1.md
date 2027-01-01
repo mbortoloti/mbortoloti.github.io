@@ -4,7 +4,7 @@ collection: teaching
 type: "Curso de Matemática"
 permalink: /teaching/metodosnumericos
 venue: "DCET, UESB"
-date: 2023-08-01
+date: 2027-01-01
 location: "Vitória da Conquista-Ba, Brasil"
 ---
  
