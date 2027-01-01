@@ -55,4 +55,4 @@ Listas de Exercícios
 Links importantes
 ======
 
-[Notebook Jupyter: como utilizar](https://docs.jupyter.org/pt-br/latest/running.html)
+[Notebook Jupyter: como utilizar (Unicamp)](https://ime.unicamp.br/julialang/Blog/jupytercolab.html)
