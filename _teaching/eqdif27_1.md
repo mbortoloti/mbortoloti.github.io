@@ -55,7 +55,7 @@ P3: 1918/12/2023 (FÍSICA), 14/12/2023 (MATEMÁTICA)
 Listas de Exercícios 
 ======
 
-[Lista 01](https://mbortoloti.github.io/files/linearalgebra/lista01.pdf)
+[Lista 01](https://mbortoloti.github.io/files/eq_27_1/lista_ed_01.html)
 
 [Lista 02](https://mbortoloti.github.io/files/linearalgebra/lista02.pdf)
 
