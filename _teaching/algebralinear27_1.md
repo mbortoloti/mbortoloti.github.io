@@ -1,7 +1,7 @@
 ---
 title: "Álgebra Linear"
 collection: teaching
-type: "Cursos de Especialização em Matemática"
+type: "Curso de Especialização em Matemática"
 permalink: /teaching/linearalgebra
 venue: "DCET, UESB"
 date: 2027-01-01
