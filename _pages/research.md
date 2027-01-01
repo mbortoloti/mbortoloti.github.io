@@ -5,7 +5,11 @@ permalink: /research/
 author_profile: true
 ---
 
-Análise numérica de buscas lineares no método de Newton Riemanniano globalizado
-======
-Neste projeto, estamos propondo um estudo numérico sobre a eficiência e robustez computacionais de buscas  lineares equipando um algoritmo que globaliza o método de Newton riemanniano. Serão desenvolvidos testes computacionais considerando problemas importantes que estejam definidos em subvariedades do $R^n$, como problemas de processamento de imagem, comunicação de sistemas, teoria de controle, entre outros. Ressaltamos que durante o desenvolvimento deste projetos buscaremos contribuir com a formação de recursos humanos na área de Matemática Aplicada e Computacional.
+My research focuses on Riemannian Optimization, with particular emphasis on the development and analysis of optimization algorithms on Riemannian manifolds. I am especially interested in extending classical optimization techniques to non-Euclidean spaces, where the underlying geometric structure plays a fundamental role in the design and theoretical analysis of numerical methods.
+
+My research interests include first- and second-order optimization methods, particularly Newton-type and Riemannian proximal algorithms, as well as their convergence properties. I investigate the use of Riemannian gradients, Hessian operators, retraction mappings, and geometric models to construct efficient algorithms with strong theoretical convergence guarantees.
+
+Another important direction of my research concerns optimization on Hadamard manifolds, including hyperbolic spaces, and the development of methods for solving optimization problems involving nonsmooth and regularized objective functions. In this context, I am particularly interested in combining second-order geometric information with nonsmooth optimization techniques.
+
+Overall, my research aims to contribute to the theoretical foundations and computational development of optimization methods on Riemannian manifolds, bridging differential geometry, nonlinear analysis, and numerical optimization.
 
