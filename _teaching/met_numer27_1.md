@@ -65,4 +65,6 @@ Links úteis
 
 [Manual do Julia](https://docs.julialang.org/en/v1/manual/getting-started/)
 
+[Livro sobre Programação com Julia](https://juliaintro.github.io/JuliaIntroBR.jl/index.html)
+
 [Notebook Jupyter: como instalar (Unicamp)](https://ime.unicamp.br/julialang/Blog/jupytercolab.html)
