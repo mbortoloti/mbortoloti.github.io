@@ -1,5 +1,5 @@
 ---
-title: "Métodos Numéricos I"
+title: "Métodos Numéricos I - DCET0923"
 collection: teaching
 type: "Curso de Matemática"
 permalink: /teaching/metodosnumericos
