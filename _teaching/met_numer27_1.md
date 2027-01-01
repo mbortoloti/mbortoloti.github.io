@@ -56,5 +56,7 @@ Links úteis
 ======
 
 [Página do Julia](https://julialang.org/)
+
 [Sobre o Julia](https://docs.julialang.org/en/v1/manual/getting-started/)
+
 [Notebook Jupyter: como instalar (Unicamp)](https://ime.unicamp.br/julialang/Blog/jupytercolab.html)
